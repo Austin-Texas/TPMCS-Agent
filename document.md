@@ -1,0 +1,2 @@
+# Implementation record
+Target: persistent TPMCS Autopilot Agent on app-host-01. First managed application: TransitOS, Austin-Texas/Transit-OS, https://transit.hastenload.com. Preserve approved TPMCS branding, layout, themes and 12-inch touchscreen support. Four target modes: Inspection Only, Automatic Repair, Full Autopilot, Continuous Monitoring. Initial milestone: authenticated read-only inspection service. Repair execution, Base44 session integration, AI budgets, GitHub synchronization and deployment verification remain pending.
